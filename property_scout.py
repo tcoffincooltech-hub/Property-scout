@@ -129,6 +129,3 @@ st.subheader("Production & Data Sources")
 - Add photo upload on mobile for on-site assessment.  
 - Legal note: Public records only; check local laws.
 
-Upload this exact code to GitHub → Deploy on Streamlit Cloud → Add to your Android home screen. It’s ready now.  
-
-Tell me the next feature or data source you want integrated, sir.
